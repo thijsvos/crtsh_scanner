@@ -17,7 +17,7 @@ A robust, asynchronous Python script to discover subdomains using certificate tr
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/crtsh-scanner.git
+    git clone https://github.com/thijsvos/crtsh_scanner.git
     cd crtsh-scanner
     ```
 
@@ -36,7 +36,7 @@ A robust, asynchronous Python script to discover subdomains using certificate tr
 
 1.  **Build the Docker image:**
     ```bash
-    docker build -t crtsh-scanner .
+    docker build -t crtsh_scanner .
     ```
 
 ## Usage
@@ -62,11 +62,11 @@ python main.py --silent example.com > subdomains.txt
 You can run the scanner directly via the Docker container:
 
 ```bash
-docker run --rm crtsh-scanner example.com
+docker run --rm crtsh_scanner example.com
 ```
 
 To run in silent mode with Docker:
 
 ```bash
-docker run --rm crtsh-scanner --silent example.com
+docker run --rm crtsh_scanner --silent example.com
 ```
